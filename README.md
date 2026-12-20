@@ -6,6 +6,9 @@ Static site for Uniwind, served by GitHub Pages from `main` at the repository ro
 index.html                              landing page
 seven-seas-kingdom/privacy/index.html   privacy policy  (required by the App Store)
 seven-seas-kingdom/support/index.html   support page     (required by the App Store)
+simpleemu/privacy/index.html            SimpleEmu privacy policy (TestFlight / App Store)
+simpleemu/support/index.html            SimpleEmu support page
+simpleemu/StarTap.gb                    homebrew test cartridge linked from App Review notes
 ```
 
 ## Do not hand-edit the privacy policy
