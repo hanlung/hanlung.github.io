@@ -29,18 +29,18 @@
 <h2>Cloud Sync</h2>
 <p>Cloud Sync is optional. If you turn on <strong>iCloud Sync</strong>, the App copies saves, save states, resume points, cheats and library details, including cover images, to <strong>iCloud Drive → SimpleEmu</strong> in your own Apple Account. If you choose a folder from another Files provider instead, that provider stores the copies under your account and its own privacy policy. We can't access either one. You can view and delete these files in the Files app.</p>
 <h2>Cover art and cheat list downloads</h2>
-<p>The App downloads two kinds of optional public files from GitHub (<code>raw.githubusercontent.com</code>):</p>
+<p>The App can download two kinds of optional files:</p>
 <ul>
-  <li><strong>Cover art</strong> from Libretro Thumbnails, requested by game title. Automatic cover downloads are off by default. TestFlight test versions turn them on. You can change this in <strong>Settings → Library &amp; Storage → Cover Art</strong>.</li>
-  <li><strong>Community cheat lists</strong> from the Libretro database, requested by file name only when you open a list.</li>
+  <li><strong>Cover art</strong> from a cover source, which is a website address you enter yourself. The App sends that site the console and catalog title of each game it looks up. The App has no source until you add one, and automatic downloads are off by default. TestFlight test versions are different: they start with Libretro Thumbnails on GitHub as the source and automatic downloads on. You can change or remove the source, or turn off automatic downloads, in <strong>Settings → Library &amp; Storage → Cover Art</strong>.</li>
+  <li><strong>Community cheat lists</strong> from the Libretro database on GitHub (<code>raw.githubusercontent.com</code>), requested by file name only when you open a list.</li>
 </ul>
-<p><strong>No ROM data or file hashes are sent</strong>, and requests carry no cookies. As with any web request, GitHub can see your IP address and which file was requested.</p>
+<p><strong>No ROM data or file hashes are sent</strong>, and requests carry no cookies. As with any web request, the site you download from can see your IP address and which file was requested. A cover source you add handles that information under its own privacy policy.</p>
 <h2>Diagnostics and exports</h2>
 <p>Debug logs stay on your device unless you choose to share one. Game titles and file names are left out unless you include them. Cheat files you export contain a ROM hash, which is used to check that the cheats match the game.</p>
 <h2>Third-party services</h2>
 <ul>
   <li><strong>Apple</strong> (App Store, TestFlight, iCloud Drive if you turn on iCloud Sync): <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
-  <li><strong>GitHub</strong> (cover art and community cheat lists): <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
+  <li><strong>GitHub</strong> (community cheat lists, and cover art if your source is on GitHub): <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
 </ul>
 <h2>Children's privacy</h2>
 <p>SimpleEmu doesn't knowingly collect personal information from anyone, including children. It has no chat, no social features and no advertising.</p>
