@@ -6,10 +6,17 @@ Static site for Uniwind, served by GitHub Pages from `main` at the repository ro
 index.html                              landing page
 seven-seas-kingdom/privacy/index.html   privacy policy  (required by the App Store)
 seven-seas-kingdom/support/index.html   support page     (required by the App Store)
+seven-seas-kingdom/album/index.html     World Album illustrations and licenses
 simpleemu/privacy/index.html            SimpleEmu privacy policy (TestFlight / App Store)
 simpleemu/support/index.html            SimpleEmu support page
 simpleemu/StarTap.gb                    homebrew test cartridge linked from App Review notes
 ```
+
+## World Album
+
+Generate the entire `seven-seas-kingdom/album/` directory from the game repository
+with `scripts/gen_album_site.py`. See the World Album section in `docs/TERRAIN_ART.md`
+there. Keep the download archive, individual PNGs and credit list together.
 
 ## Do not hand-edit the privacy policy
 
